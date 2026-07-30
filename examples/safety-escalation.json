@@ -1,0 +1,12 @@
+{
+  "requestId": "demo-extreme-001",
+  "eventKind": "blocked_destructive_action",
+  "riskLevel": "extreme",
+  "workspaceLabel": "Synthetic demo workspace",
+  "recipient": {
+    "phone": "+15550102020",
+    "relationship": "consenting project owner",
+    "consentRecordedAt": "2026-07-30T00:00:00.000Z"
+  },
+  "secretValues": []
+}

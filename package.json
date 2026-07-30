@@ -1,0 +1,15 @@
+{
+  "name": "dollar-callback-gate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/cli.mjs && node --check src/callback-gate.mjs && node --check src/calle-api.mjs",
+    "test": "node --test",
+    "preview": "node src/cli.mjs --preview examples/safety-escalation.json"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
+

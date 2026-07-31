@@ -1,4 +1,6 @@
-.env.local
+.env
+.env.*
+examples/*.private.json
 node_modules/
 coverage/
-
+*.log

@@ -3,6 +3,7 @@
   "eventKind": "blocked_destructive_action",
   "riskLevel": "extreme",
   "workspaceLabel": "Synthetic demo workspace",
+  "actionSummary": "A recursive deletion request was blocked before execution.",
   "recipient": {
     "phone": "+15550102020",
     "relationship": "consenting project owner",

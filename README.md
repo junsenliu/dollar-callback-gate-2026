@@ -57,7 +57,7 @@ src/calle-api.mjs      minimal official CALL-E API client
 src/cli.mjs            preview / deliberately explicit real-call command
 test/                  no-network safety tests
 skill/                 proposed reusable contribution for CALL-E agents
-docs/                  submission and upstream-contribution drafts
+JUDGE_GUIDE.md         reproducible preview-only judge path
 ```
 
 ## Status and limitations
